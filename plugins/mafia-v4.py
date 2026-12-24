@@ -7,7 +7,7 @@ from telebot import types
 
 DATA_FILE = Path(__file__).resolve().parent.parent / "mafia_data.json"
 LOCK = threading.RLock()
-OWNER_ID = 8828961826
+OWNER_ID = (ur user id of telegram)
 AUTO_VOTE_SECONDS = 120  # 2 minutes
 
 # Active games keyed by group chat_id (int)
